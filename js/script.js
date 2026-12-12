@@ -19,8 +19,16 @@
 // =========================================================
 
 // ===== MENU =====
+const boutonMenu = document.querySelector(".bouton-menu");
+const menuPrincipal = document.querySelector ("#menu-principal");
 
-
+if(boutonMenu && menuPrincipal) {
+    boutonMenu.addEventListener ("click", () => {
+        const estOuvert = menuPrincipal.classList.toggle("ouvert");
+        boutonMenu.setAttribute('aria-expanded', string(estOuvert));
+        boutonMenu.setAttribute('aria-label',estOuvert ? "Fermer le menu": "Ouvri le menu");
+    })
+}
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 
