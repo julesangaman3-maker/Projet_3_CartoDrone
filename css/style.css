@@ -89,6 +89,8 @@ header {
   background: transparent;
   border: none;
   cursor: pointer;
+  background-color: white;
+  border-radius: 30px;
 }
 
 .menu-principal {
