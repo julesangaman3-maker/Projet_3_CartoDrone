@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
+  <meta name="description"
+    content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
   <title>Fosse pédologique — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <div class="barre-haut">
+      <a class="logo" href="../index.html">CartoDrone</a>
+      <button class="bouton-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <img src="../images/icône-menu.png.png" alt="" width="28" height="28">
+      </button>
+    </div>
+    <navid id="menu-principal" class="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,18 +35,43 @@
   </header>
 
   <main>
-    <h1>La fosse pédologique</h1>
+    <section class="accroche">
+      <h1>La fosse pédologique</h1>
+      <h2>Lire le sol en profondeur</h2>
+      <p>Une fosse pédologique ouvre le sol sur une hauteur et montre ses couches, appelées horizons</p>
+    </section>
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
+    <section class="contenu">
+
+      <article class="carte">
+        <h2>Horizon A</h2>
+        <p>Couche de surface, riche en matière organique et en racine. <br>Epaisseur mesureée: </p>
+      </article>
+
+      <article class="carte">
+        <h2> Horizon Ap</h2>
+        <p> Couche intermédiaire où s'accumulent l'argile et certain élément. <br>Epaisseur mesurée:</p>
+      </article>
+
+      <article class="carte">
+<h2>Horizon Bg</h2>
+<p>Roche mère plus ou moins altérée, sous le sol travaillé. <br>Profondeur mesureée: </p>
+      </article>
+
+        <div>
+        <p> pour aller plus loin: </p>
+        <figure>
+          <img src="" alt="">
+          <figcaption>Fosse pédologique</figcaption>
+        </figure>
+        <video src="" alt="video des la fosse pédologique" width="800" height="400"></video>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br>N'DIAMOI ANGAMAN JULES CHRIST</p>
   </footer>
 </body>
+
 </html>

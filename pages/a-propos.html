@@ -11,8 +11,14 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <div class="barre-haut">
+      <a class="logo" href="../index.html">CartoDrone</a>
+      <button class="bouton-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <img src="../images/icône-menu.png.png" alt="" width="28" height="28">
+      </button>
+    </div>
+    <navid id="menu-principal" class="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -26,17 +32,31 @@
   </header>
 
   <main>
+    <section class=" accroche">
     <h1>À propos</h1>
+    <h2>Derrière CartoDrone</h2>
+    <p>Le projet,la personne qui ne mène et le contexte dans lequel il est né.</p>
+   </section>
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
+   <section class="contenu">
+<article class="carte">
+<h2>Qui suis-je</h2>
+<p>N'DIAMOI, diplomé en économie(novembre 2026), en formation AgriTech à la Digital Farming School. Mon objectif : contricuer a la digitalisation de l'agriculture en Côte d'Ivoire. </p>
+</article>
+
+<article class="carte">
+<h2> Le contxte du projet</h2>
+<p>CartoDrone est un projet individuel du Brief 3, Sprint 2 (du 08 au 18 décembre 2026). Il servira d'outil pédagogique aux futurs élèves  du cours de pédologie. </p>
+</article>
+
+<article class="carte">
+  <h2>crédits</h2>
+</article>
+   </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br>N'DIAMOI ANGAMAN JULES CHRIST</p>
   </footer>
 </body>
 </html>

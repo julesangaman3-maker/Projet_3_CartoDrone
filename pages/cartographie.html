@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+    <div class="barre-haut">
+      <a class="logo" href="../index.html">CartoDrone</a>
+      <button class="bouton-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <img src="../images/icône-menu.png.png" alt="" width="28" height="28">
+      </button>
+    </div>
+    <navid id="menu-principal" class="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
@@ -26,18 +35,44 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <section class="accroche">
+      <h1>la cartographie du terrain</h1>
+      <h2>La parcelle vue du ciel</h2>
+      <p>Le drone survole la parcelle, les images sont assemblées en une carte précise, repérée par point GPS.</p>
+    </section>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
+    <section class="contenu">
+      <article class="carte">
+        <h2>Le vol du drone</h2>
+        <p>Trajectoire en lignes parallèles avec recouvrement des photos. <br> Altitude et date de vol:</p>
+      </article>
+
+      <article class="carte">
+        <h2> Les points GPS</h2>
+        <p>Des repères posés au sol servent à cadrer la carte sur le terrain. <br> Nombre de point :</p>
+      </article>
+
+      <article class="carte">
+        <h2>La carte obtenue</h2>
+        <p>Assemblage des photos en une image de la parcelle <br> Surface mesurée: </p>
+      </article>
+
+      <div>
+        <p> pour aller plus loin: </p>
+        <figure>
+          <img src="" alt="">
+          <figcaption>Cartographie terrain par drone </figcaption>
+        </figure>
+        <video src="" alt="video de cartographie terrain" width="800" height="400"></video>
+      </div>
+
+
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br>N'DIAMOI ANGAMAN JULES CHRIST</p>
   </footer>
 </body>
+
 </html>

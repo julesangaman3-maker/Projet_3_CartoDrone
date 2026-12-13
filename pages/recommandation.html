@@ -12,8 +12,14 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+   <div class="barre-haut">
+      <a class="logo" href="../index.html">CartoDrone</a>
+      <button class="bouton-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <img src="../images/icône-menu.png.png" alt="" width="28" height="28">
+      </button>
+    </div>
+    <nav id="menu-principal" class="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -27,19 +33,32 @@
   </header>
 
   <main>
+    <section class="accroche">
     <h1>Outil de recommandation de cultures</h1>
+    <h2>Quelle culture pour votre sol ?</h2>
+    <p>Choisissez votre : l'outil compare ses besoins aux résultats des analyses </p>
+</section> 
 
-    <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
+<section class="contenu">
+
+  <form class="carte formulaire" id="formulaire-reco">
+    <div>
+      <label for="choix-culture">Votre culture</label>
+      <select name="culture" id="choix-culture" required>
+        <option value="">Choisir une culture</option>
+      </select>
+    </div>
+    <button class="bouton-formulaire" type="submit">Voir la recommandation</button>
+  </form>
+  <div class="carte" id="resultat-reco" aria-live="polite">
+    <p>Choisissez une culture pour voir si elle peut reussir sur votre parcelle.</p>
+
+  </div>
+</section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br>N'DIAMOI ANGAMAN JULES CHRIST</p>
   </footer>
 </body>
 </html>

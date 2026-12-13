@@ -11,8 +11,14 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
+  <div class="barre-haut">
+      <a class="logo" href="../index.html">CartoDrone</a>
+      <button class="bouton-menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+        aria-controls="menu-principal">
+        <img src="../images/icône-menu.png.png" alt="" width="28" height="28">
+      </button>
+    </div>
+    <navid id="menu-principal" class="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -25,19 +31,43 @@
     </nav>
   </header>
 
-  <main>
+  <main> 
+    <section class="accroche">
     <h1>Analyses du sol</h1>
+    <h2>Ce que le sol contient</h2>
+    <p>Des échantillons prélévées dans la fosse sont analysées au laboratoire pour mesurer leurs propriétés</p>
+</section>
+   
+<section class="contenu">
 
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
+  <article class="carte">
+<h2>pH et texture</h2>
+<p>Acidité du sol et proportion de sable , de limon et d'argile. <br>Résultats: </p>
+  </article>
+
+  <article class="carte">
+<h2> Azote,phosphore,potassium</h2>
+<p>Les trois éléments majeurs pour les cultures, convertis en kg/ha. <br> Resultats: </p>
+  </article>
+
+  <article class="carte">
+<h2>Matière organique</h2>
+<p>Réserve qui nourrit sol et retient l'eau. <br>Résultat :</p>
+  </article>
+
+  <div>
+        <p> pour aller plus loin: </p>
+        <figure>
+          <img src="" alt="">
+          <figcaption>Analyse des prélèvements du sol</figcaption>
+        </figure>
+        <video src="" alt="video de l'analyse des prélèvements du sol" width="800" height="400"></video>
+      </div>
+</section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · <br>N'DIAMOI ANGAMAN JULES CHRIST</p>
   </footer>
 </body>
 </html>
