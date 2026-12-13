@@ -20,8 +20,9 @@
         aria-controls="menu-principal">
         <img src="../images/icône-menu.png.png" alt="" width="28" height="28">
       </button>
+      <figure> <img src="../images/contacs.jpg" alt=""></figure>
     </div>
-    <navid id="menu-principal" class="menu-principal" aria-label="Menu principal">
+    <nav id="menu-principal" class="menu-principal" aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
@@ -31,7 +32,7 @@
         <li><a href="a-propos.html">À propos</a></li>
         <li><a href="contact.html" aria-current="page">Contact</a></li>
       </ul>
-      </nav>
+    </nav>
   </header>
 
   <main>
@@ -41,7 +42,7 @@
       <p>Ecriver-nous : nous répondons dès que possible.</p>
     </section>
     <section class="contenu">
-      <form class="text" id="nom" autocomplete="name" required>
+      <form class="carte formulaire" id="formulaire-contact" novalidate>
         <div>
           <input type="text" id="nom" name="nom" autocomplete="name" required>
           <p class="erreur" id="erreur-nom"></p>
@@ -67,7 +68,7 @@
             <option value="culture">Une culture à ajouter</option>
             <option value="autre">Autre</option>
           </select>
-<p class="erreur" id="erreur-sujet"></p>
+          <p class="erreur" id="erreur-sujet"></p>
         </div>
 
         <div>

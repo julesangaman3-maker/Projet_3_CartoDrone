@@ -25,6 +25,10 @@
   --couleur-texte-sombre: #000000;
   --police-titre: Georgia, "Times New Roman", serif;
   --police-texte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --couleur-carte:#FFFFFF;
+  --couluer-erreur:red;
+  --couleur-bordure:#CFC98A;
+
 }
 
 /* ===== BASE ===== */
@@ -121,6 +125,7 @@ header {
 }
 
 /* ===== CONTENU ===== */
+/*CONTENU PAGE ACCUEIL*/
 .accroche {
   padding: 1.5rem 1.5rem 2.5rem;
   background-color: var(--couleur-principale);
@@ -185,6 +190,9 @@ header {
   aspect-ratio: 9/10;
   object-fit: cover;
 }
+
+/*CONTENUE DES AUTRES PAGE*/
+
 
 /* ===== FORMULAIRES ===== */
 
