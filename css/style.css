@@ -457,13 +457,11 @@ footer {
   padding: 1.5rem 1.5rem;
   font-size: 0.88rem;
   text-align: center;
+  padding-bottom:5px
 }
 
 
-.pieds-de-page {
-  background-color: var(--couleur-principale);
-  color: var(--couleur-texte-clair);
-}
+
 
 /* ===== RESPONSIVE ===== */
 /*POUR LES ORDINATEURS*/
@@ -721,6 +719,15 @@ html,
 body{
   max-width: 100%;
   overflow:hidden;
+}
+
+.pieds-de-page {
+  background-color: var(--couleur-principale);
+  color: var(--couleur-texte-clair);
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  line-height: 1.3;
+
 }
 }
 
