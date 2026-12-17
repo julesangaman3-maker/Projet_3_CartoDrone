@@ -710,7 +710,19 @@ footer {
   .contenu{grid-template-columns: repeat(2,1fr);}
 
 }
-
+@media screen and(max-width=700px) {
+  body{
+  .contenu{grid-template-columns: 1fr;};
+.contenu > div {grid-column: 1/-1;};
+.imgAutre{grid-template-columns: repeat(2,1fr)};
+.imgAutre figcaption{ grid-column: 1/-1};
+  }
+html,
+body{
+  max-width: 100%;
+  overflow:hidden;
+}
+}
 
 
 /*REDUIRE LES ANIMATION*/
