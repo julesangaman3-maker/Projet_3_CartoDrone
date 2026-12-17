@@ -28,7 +28,7 @@
   --couleur-carte: #FFFFFF;
   --couluer-erreur: red;
   --couleur-bordure: #CFC98A;
-
+  --couleur-moyen: #8A5A00;
 }
 
 /* ===== BASE ===== */
@@ -38,6 +38,9 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background-color: var(--couleur-fond);
@@ -74,7 +77,8 @@ textarea:focus-visible {
 
 header a:focus-visible,
 header button:focus-visible,
-.accroche a:focus-visible {
+.accroche a:focus-visible,
+.pieds-de-page {
   outline-color: var(--couleur-texte-clair);
 }
 
@@ -110,6 +114,7 @@ header {
   height: 11rem;
   object-fit: cover;
   border-radius: 1rem;
+  height: 18rem;
 }
 
 
@@ -185,6 +190,13 @@ header {
   line-height: 1.15;
 }
 
+.accroche h2 {
+  margin-top: 0.75rem;
+  font-family: var(--police-titre);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
 .accroche p {
   margin-top: 1rem;
   font-size: 1rem;
@@ -215,6 +227,7 @@ header {
   border-radius: 30PX;
   padding: 0.4rem 0.6rem;
   margin-left: 15%;
+  transition: opacity 0.2s;
 }
 
 .bouton-contour {
@@ -224,21 +237,35 @@ header {
   border-color: var(--couleur-texte-sombre);
   border-radius: 30px;
   padding: 0.4rem 0.6rem;
-
+  transition: opacity 0.2s;
 }
 
 .image-accueil {
-  margin: 1.5rem;
+  margin: 1.5rem 0 0;
 }
 
-.image-accueil img {
+.image-accueil img >.page-accueil {
   width: 100%;
-  aspect-ratio: 9/10;
+  aspect-ratio: 16/90;
   object-fit: cover;
+  border-radius: 1rem;
 }
 
 /*CONTENUE DES AUTRES PAGE*/
 /*Entêtê d'introduction*/
+.accroche{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1rem 1.5;
+}
+.carte,
+.contenu >div{
+  padding: 1.25rem;
+  background-color: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 1rem;
+}
 .accroche h1 {
   font-family: var(--police-titre);
   font-size: 1.5rem;
@@ -280,7 +307,7 @@ header {
 }
 
 .lien-ressource {
-  color: var(--couleur-texte-clair);
+  color: var(--couleur-principale);
   font-weight: 600;
 }
 
@@ -293,6 +320,8 @@ header {
 }
 
 .contenu figure {
+  display: grid;
+  grid-template-columns: repeat(2,1FR);
   margin-top: 1rem;
 }
 
@@ -313,18 +342,31 @@ header {
 }
 
 .imgAutre {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 200px;
-  height: 50px;
-  gap: 10px;
+ display: grid;
+ grid-template-columns: 1fr;
+ gap: 1rem;
+ margin-top: 1rem;
 }
 
-.imgAutreC{
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+.imgAutre img{
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+.imgAutre figure{
+  margin: 0;
+}
+
+.imgAutre figcaption{
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.contenu video{
+  width: 100%;
+  margin-top: 1rem;
+  border-radius: 0.75rem;
 }
 /* ===== FORMULAIRES ===== */
 .formulaire {
@@ -376,22 +418,25 @@ fieldset {
 
 .bouton-formulaire {
   justify-self: start;
-  padding: 0.5rem;
-  background-color: rgba(52, 232, 25, 0.573);
-  color: black;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--couleur-principale);
+  color:var(--couleur-texte-clair);
   border: none;
+  border-radius: 30px;
+  font: inherit;
   font-weight: 600;
   cursor: pointer;
+  transition: opacity 0.2s;
 }
 
 .erreur {
   background-color: aliceblue;
   color: var(--couleur-principale);
-  font-weight: 800;
+  font-weight: 700;
+  font-size: 0.9rem;
 }
 
 .message-succes {
-  min-height: 1.25rem;
   color: var(--couleur-principale);
   font-weight: 600;
 
@@ -399,10 +444,9 @@ fieldset {
 
 /* ===== PIED DE PAGE ===== */
 footer {
-  padding: 1.5rem;
+  padding: 1.5rem 1.5rem;
   font-size: 0.88rem;
   text-align: center;
-  max-height: 10%;
 }
 
 
@@ -419,7 +463,7 @@ footer {
   }
 
   .barre-haut {
-    display: block;
+    display: none;
   }
 
   header {
@@ -465,6 +509,7 @@ footer {
     width: 100%;
     aspect-ratio: 16/9;
     object-fit: cover;
+    
   }
 
   .page-accueil {
@@ -616,8 +661,16 @@ footer {
   }
 }
 
-/*POUR LES TABLETTES*/
-@media (min-width:768px) {
+.contenu{
+  grid-template-columns: repeat(3,1fr);
+  gap: 1.5rem;
+}
+
+.imgAutre{
+  grid-template-columns: repeat(3,1fr);
+}
+/*POUR les petits écran*/
+@media (min-width:100px) {
 
   .accroche,
   .contenu {
