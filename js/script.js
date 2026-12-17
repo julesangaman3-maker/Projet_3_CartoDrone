@@ -30,9 +30,6 @@ if(boutonMenu && menuPrincipal) {
         boutonMenu.setAttribute('aria-label',estOuvert ? "Fermer le menu": "Ouvri le menu");
     })
 }
-
-
-
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
 

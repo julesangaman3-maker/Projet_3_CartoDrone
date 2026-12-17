@@ -672,16 +672,10 @@ footer {
   .page-accueil {
     overflow: hidden;
   }
+  .contenu{ grid-template-columns:repeat(3,1fr) ;
+  }
 }
 
-.contenu{
-  grid-template-columns: repeat(3,1fr);
-  gap: 1.5rem;
-}
-
-.imgAutre{
-  grid-template-columns: repeat(3,1fr);
-}
 /*POUR les petits écran*/
 @media (min-width:768px) {
 
@@ -713,7 +707,11 @@ footer {
   width: 100%;
   aspect-ratio: 16/9;
   object-fit: cover;
+  .contenu{grid-template-columns: repeat(2,1fr);}
+
 }
+
+
 
 /*REDUIRE LES ANIMATION*/
 @media (prefers-reduced-motion: reduce) {
