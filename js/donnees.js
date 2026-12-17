@@ -17,7 +17,7 @@
 // = 10 000 m² × profondeur (m) × densité apparente (t/m³).
 // Détaillez votre calcul dans docs/rapport-fosse.md.
 const analyseSol = {
-  parcelle: Yamoussoukro,          // texte : nom ou lieu de la parcelle
+  parcelle: "Yamoussoukro",          // texte : nom ou lieu de la parcelle
   surfaceHa:  2.5,        // nombre : surface mesurée par drone / GPS, en hectares (ha)
   profondeurCm: 30,      // nombre : épaisseur de sol analysée, en centimètres (cm)
   densiteApparente: 1.35,  // nombre : densité apparente du sol, en t/m³
@@ -26,7 +26,7 @@ const analyseSol = {
   phosphore: 28,         // nombre : phosphore assimilable, en kg P2O5/ha
   potassium: 120,         // nombre : potassium échangeable, en kg K2O/ha
   matiereOrganique: 2.8,  // nombre : matière organique, en % (environ carbone organique × 1,72)
-  texture: "limoneux"           // texte : une des textures de la liste ci-dessous
+  texture: "limoneuse"           // texte : une des textures de la liste ci-dessous
 };
 
 // Textures possibles : écrivez-les TOUJOURS avec ces mots exacts, dans
