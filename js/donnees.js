@@ -52,7 +52,7 @@ const besoinsCultures = [
     textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
-  }
+  },
 
   {
     id: "riz",
